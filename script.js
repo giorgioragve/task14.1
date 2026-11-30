@@ -1,0 +1,6 @@
+console.log("giorgi oragvelidze")
+console.log(365*24)
+console.log("ერთ წელიწადში ", 365*24, "საათია")
+console.warn("random")
+console.error("random")
+// console.clear()
